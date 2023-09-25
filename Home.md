@@ -1,4 +1,4 @@
 Welcome to the scrcpy wiki!
 
-
-./scrcpy --window-borderless --power-off-on-close --show-touches --disable-screensaver -Sw
+./adb -s 192.168.31.148:5555
+./scrcpy -Sw --window-borderless --power-off-on-close --show-touches --disable-screensaver
