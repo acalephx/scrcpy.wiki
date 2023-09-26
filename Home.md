@@ -3,13 +3,13 @@ Welcome to the scrcpy wiki!
 
 work
 ```shell
-./adb -s 192.168.0.139:5555
+./adb connect 192.168.0.139:5555 -s 
 ```
 
 
 home
 ```shell
-./adb -s 192.168.31.148:5555
+./adb connect 192.168.31.148:5555 -s 
 ```
 
 
